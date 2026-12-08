@@ -28,3 +28,13 @@ Curso: 2026/2027
 ## Historial de versiones
 - v1.0: primera version con las dos tareas.
 - v1.1: version posterior a la correccion de la incidencia.
+
+## Estado de la rama Tarea1_Sami
+
+- Tarea: Tarea 1
+- Miembro: Sami
+- Responsable de la tarea: Haitam
+- Contribucion de Sami: 2 commits (`0cd5abe`, `2110fdf`)
+- Archivos modificados: `tarea1_config.txt`, `tarea1_modulo.txt`
+- Alcance: solo archivos de la Tarea 1; no contiene archivos de la Tarea 2.
+- Integracion: pendiente de fusionar en `Tarea1`
