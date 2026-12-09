@@ -1,0 +1,11 @@
+﻿Configuracion inicial del modulo.
+Proyecto de simulacion PGPI.
+
+Contribucion de Haitam:
+Se establecen los parametros basicos de configuracion del proyecto.
+
+Contribucion de Sami:
+Se completan los parametros de configuracion del modulo de la Tarea 1:
+- entorno = desarrollo
+- idioma = es
+- modo_depuracion = activo
