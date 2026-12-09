@@ -8,9 +8,9 @@ Repositorio: https://github.com/Haitaam/PGPI-Practica-9
 
 ## Descripcion
 
-Proyecto de simulacion usado para practicar la gestion de la configuracion
-del software con Git, GitHub y Jira. Cada tarea se desarrolla en su propia rama
-y cada miembro del equipo trabaja en una rama personal derivada de ella.
+Proyecto de simulacion para practicar la gestion de la configuracion del
+software con Git, GitHub y Jira. Cada tarea se desarrolla en su propia rama y
+cada miembro trabaja en una rama personal derivada de la rama de la tarea.
 
 ## Equipo
 
@@ -20,52 +20,57 @@ y cada miembro del equipo trabaja en una rama personal derivada de ella.
 ## Tareas
 
 ### Tarea 1
+
 - Responsable: Haitam
 - Participantes: Haitam y Sami
 - Rama: `Tarea1` (creada desde `main`)
-- Ramas personales: `Tarea1_Haitam`, `Tarea1_Sami` (creadas desde `Tarea1`)
-
-Archivos: `tarea1_config.txt`, `tarea1_modulo.txt`.
+- Ramas personales: `Tarea1_Haitam`, `Tarea1_Sami`
+- Archivos: `tarea1_config.txt`, `tarea1_modulo.txt`
 
 ### Tarea 2
+
 - Responsable: Sami
 - Participantes: Sami y Haitam
 - Rama: `Tarea2` (creada desde `main`)
-- Ramas personales: `Tarea2_Sami`, `Tarea2_Haitam` (creadas desde `Tarea2`)
-
-Archivos: `tarea2_config.txt`, `tarea2_modulo.txt`.
-
-## Rama principal
-
-- `main`: integracion final del proyecto. Todavia no contiene las tareas
-  integradas porque faltan los commits de Sami en sus ramas personales.
+- Ramas personales: `Tarea2_Sami`, `Tarea2_Haitam`
+- Archivos: `tarea2_config.txt`, `tarea2_modulo.txt`
 
 ## Estado de las ramas
 
 | Rama | Estado |
 | --- | --- |
-| `Tarea1_Haitam` | 2 commits reales, pushado a GitHub, integrado en `Tarea1` |
-| `Tarea2_Haitam` | 2 commits reales, pushado a GitHub, integrado en `Tarea2` |
-| `Tarea1_Sami` | Creada desde `Tarea1`, preparada para Sami; sin commits de Sami todavia |
-| `Tarea2_Sami` | Creada desde `Tarea2`, preparada para Sami; sin commits de Sami todavia |
-| `Tarea1` | Contiene los cambios de Haitam; pendiente de los cambios de Sami |
-| `Tarea2` | Contiene los cambios de Haitam; pendiente de los cambios de Sami |
+| `main` | Integracion final: Tarea 1, Tarea 2 y correccion de SCRUM-1 |
+| `Tarea1` | Incluye los commits de Haitam y Sami |
+| `Tarea2` | Incluye los commits de Haitam y Sami |
+| `Tarea1_Haitam` | 2 commits de Haitam; integrada en `Tarea1` |
+| `Tarea1_Sami` | 2 commits de Sami; integrada en `Tarea1` |
+| `Tarea2_Haitam` | 2 commits de Haitam; integrada en `Tarea2` |
+| `Tarea2_Sami` | 2 commits de Sami; integrada en `Tarea2` |
+| `SCRUM-1` | Rama de la incidencia; integrada en `main` |
 
 ## Versiones
 
-- `v1.0`: pendiente. Se creara cuando `Tarea1` y `Tarea2` esten completas
-  (incluidos los commits de Sami) y se hayan integrado en `main`.
-- `v1.1`: pendiente. Se creara despues de la correccion de la incidencia de Jira.
+- `v1.0`: hito con las Tareas 1 y 2 integradas en `main`.
+- `v1.1`: version posterior a la correccion de la incidencia `SCRUM-1`.
 
 ## Integracion con Jira
 
-Pendiente. No hay una instancia de Jira configurada ni autenticada en este
-entorno, por lo que todavia no existe una incidencia real ni una clave de
-incidencia. No se registrara ninguna clave inventada.
+- Proyecto: https://haitamelahmar.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
+- Incidencia: `SCRUM-1` - "Falta validacion de los parametros de configuracion del modulo"
+  https://haitamelahmar.atlassian.net/browse/SCRUM-1
+- La aplicacion "GitHub for Atlassian" esta conectada al repositorio, por lo
+  que la rama `SCRUM-1` y sus commits aparecen en el panel Development.
+- El repositorio es publico, por lo que no requiere invitacion en GitHub.
+- El profesor `dperalta@ugr.es` debe tener acceso al proyecto Jira.
 
-Cuando este disponible:
-1. Conectar este repositorio de GitHub con el proyecto de Jira.
-2. Crear una incidencia de configuracion y anotar su clave real.
-3. Crear una rama `SCRUM-<clave>` desde `main`.
-4. Hacer una correccion real y un commit con la clave en el mensaje.
-5. Integrar la rama en `main`, hacer push y crear el tag `v1.1`.
+### Correccion de SCRUM-1
+
+- Rama: `SCRUM-1`
+- Commit: `ef919bf` - `SCRUM-1: valida los parametros de configuracion del modulo`
+- Fix: `validar_config.ps1` comprueba que `entorno`, `idioma` y
+  `modo_depuracion` tengan valores permitidos.
+- Uso:
+  `powershell -ExecutionPolicy Bypass -File ./validar_config.ps1 -ConfigPath tarea2_config.txt`
+- El script devuelve 0 si la configuracion es valida, 1 si hay valores
+  incorrectos o parametros ausentes y 2 si el archivo no existe.
+- La rama `SCRUM-1` se fusiona en `main` y se etiqueta como `v1.1`.
