@@ -1,0 +1,9 @@
+﻿Modulo principal de la Tarea 2.
+Este archivo representa el segundo modulo del proyecto.
+
+Primera contribucion de Haitam:
+Se define la estructura funcional del segundo modulo.
+
+Contribucion de Sami:
+Se amplia la funcionalidad del modulo con la validacion de la
+configuracion y la gestion de incidencias asociadas.
