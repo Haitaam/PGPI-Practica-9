@@ -7,3 +7,7 @@ Se anaden los parametros de configuracion del modulo:
 - idioma = es
 - modo_depuracion = activo
 Estos parametros permiten inicializar el modulo de la Tarea 2.
+
+Contribucion de Sami:
+Se revisan los parametros de configuracion del modulo de la Tarea 2
+y se comprueba que los valores permitidos estan definidos.
